@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hej och välkommen till min Github-profil!🙏
+
+### Om mig:
+- Jag har skapat ett konto som en del av skoluppgift och har ingen erfarenhet av versionshantering sedan innan.
+- Jag läser **Webbutveckling** på Mittuniversitetet och både programmering och webb är nytt för mig.
+- Jag tycker att JavaScript är roligt men ofta frustrerande ologiskt!🥸
+
+### Kontakt
+**Josefine Backlund**
+
+📫josefine.backlund@hotmail.com
 
 <!--
 **direstraits97/direstraits97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
